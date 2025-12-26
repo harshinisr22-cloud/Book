@@ -1,0 +1,17 @@
+print("Welcome to the Magic Library ✨")
+
+name = input("Enter your name: ")
+fav_genre = input("Enter your favourite genre (story/tech/motivation): ")
+
+if fav_genre == "story":
+    book = "Harry Potter"
+elif fav_genre == "tech":
+    book = "Python Basics"
+elif fav_genre == "motivation":
+    book = "Atomic Habits"
+else:
+    book = "Wings of Fire"
+
+print("\nHello", name)
+print("Based on your choice, we suggest this book:")
+print(book)
